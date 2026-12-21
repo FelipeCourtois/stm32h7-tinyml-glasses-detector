@@ -1,0 +1,11 @@
+# Training, evaluation and analysis (tested with Python 3.9 on macOS, Apple silicon).
+# TensorFlow 2.20 with the legacy Keras 2 API (tf_keras): train.py sets
+# TF_USE_LEGACY_KERAS=1 before importing TensorFlow.
+tensorflow==2.20.0
+tf_keras==2.20.1
+numpy==2.0.2
+scipy==1.13.1
+scikit-learn==1.6.1
+pandas==2.3.3
+pillow==11.3.0
+matplotlib==3.9.4
