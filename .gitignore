@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Dataset and raw captures (not distributed, see data/README.md)
+dataset/
+dataset_raw/
+captures/
+
+# Training outputs that are not versioned (the .tflite models are)
+*.keras
+*.h5
+
+# Firmware build trees and CubeMX scratch
+firmware/build/
+firmware/mx.scratch
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
