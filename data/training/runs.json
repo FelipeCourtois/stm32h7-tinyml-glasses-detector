@@ -1,0 +1,218 @@
+[
+  {
+    "size": 96,
+    "seed": 42,
+    "base": "mobilenetv2_0.35_96",
+    "epochs_phase1": 14,
+    "restored_phase1": 9,
+    "epochs_phase2": 14,
+    "restored_phase2": 7,
+    "lr_reductions": 5,
+    "float32_test_acc": 0.8667,
+    "int8_quant": {
+      "in_scale": 1.0,
+      "in_zero": -128,
+      "out_scale": 0.00390625,
+      "out_zero": -128
+    },
+    "minutes": 6.0
+  },
+  {
+    "size": 96,
+    "seed": 7,
+    "base": "mobilenetv2_0.35_96",
+    "epochs_phase1": 12,
+    "restored_phase1": 7,
+    "epochs_phase2": 16,
+    "restored_phase2": 9,
+    "lr_reductions": 5,
+    "float32_test_acc": 0.8756,
+    "int8_quant": {
+      "in_scale": 1.0,
+      "in_zero": -128,
+      "out_scale": 0.00390625,
+      "out_zero": -128
+    },
+    "minutes": 5.5
+  },
+  {
+    "size": 96,
+    "seed": 123,
+    "base": "mobilenetv2_0.35_96",
+    "epochs_phase1": 13,
+    "restored_phase1": 8,
+    "epochs_phase2": 20,
+    "restored_phase2": 13,
+    "lr_reductions": 6,
+    "float32_test_acc": 0.8741,
+    "int8_quant": {
+      "in_scale": 1.0,
+      "in_zero": -128,
+      "out_scale": 0.00390625,
+      "out_zero": -128
+    },
+    "minutes": 6.4
+  },
+  {
+    "size": 128,
+    "seed": 42,
+    "base": "mobilenetv2_0.35_128",
+    "epochs_phase1": 15,
+    "restored_phase1": 10,
+    "epochs_phase2": 18,
+    "restored_phase2": 11,
+    "lr_reductions": 6,
+    "float32_test_acc": 0.8667,
+    "int8_quant": {
+      "in_scale": 1.0,
+      "in_zero": -128,
+      "out_scale": 0.00390625,
+      "out_zero": -128
+    },
+    "minutes": 7.8
+  },
+  {
+    "size": 128,
+    "seed": 7,
+    "base": "mobilenetv2_0.35_128",
+    "epochs_phase1": 12,
+    "restored_phase1": 7,
+    "epochs_phase2": 10,
+    "restored_phase2": 3,
+    "lr_reductions": 5,
+    "float32_test_acc": 0.8548,
+    "int8_quant": {
+      "in_scale": 1.0,
+      "in_zero": -128,
+      "out_scale": 0.00390625,
+      "out_zero": -128
+    },
+    "minutes": 4.8
+  },
+  {
+    "size": 128,
+    "seed": 123,
+    "base": "mobilenetv2_0.35_128",
+    "epochs_phase1": 13,
+    "restored_phase1": 8,
+    "epochs_phase2": 22,
+    "restored_phase2": 15,
+    "lr_reductions": 7,
+    "float32_test_acc": 0.877,
+    "int8_quant": {
+      "in_scale": 1.0,
+      "in_zero": -128,
+      "out_scale": 0.00390625,
+      "out_zero": -128
+    },
+    "minutes": 7.5
+  },
+  {
+    "size": 160,
+    "seed": 42,
+    "base": "mobilenetv2_0.35_160",
+    "epochs_phase1": 14,
+    "restored_phase1": 9,
+    "epochs_phase2": 14,
+    "restored_phase2": 7,
+    "lr_reductions": 5,
+    "float32_test_acc": 0.8785,
+    "int8_quant": {
+      "in_scale": 1.0,
+      "in_zero": -128,
+      "out_scale": 0.00390625,
+      "out_zero": -128
+    },
+    "minutes": 8.0
+  },
+  {
+    "size": 160,
+    "seed": 7,
+    "base": "mobilenetv2_0.35_160",
+    "epochs_phase1": 12,
+    "restored_phase1": 7,
+    "epochs_phase2": 17,
+    "restored_phase2": 10,
+    "lr_reductions": 5,
+    "float32_test_acc": 0.877,
+    "int8_quant": {
+      "in_scale": 1.0,
+      "in_zero": -128,
+      "out_scale": 0.00390625,
+      "out_zero": -128
+    },
+    "minutes": 7.0
+  },
+  {
+    "size": 160,
+    "seed": 123,
+    "base": "mobilenetv2_0.35_160",
+    "epochs_phase1": 17,
+    "restored_phase1": 12,
+    "epochs_phase2": 18,
+    "restored_phase2": 11,
+    "lr_reductions": 8,
+    "float32_test_acc": 0.883,
+    "int8_quant": {
+      "in_scale": 1.0,
+      "in_zero": -128,
+      "out_scale": 0.00390625,
+      "out_zero": -128
+    },
+    "minutes": 8.5
+  },
+  {
+    "size": 192,
+    "seed": 42,
+    "base": "mobilenetv2_0.35_192",
+    "epochs_phase1": 14,
+    "restored_phase1": 9,
+    "epochs_phase2": 26,
+    "restored_phase2": 19,
+    "lr_reductions": 7,
+    "float32_test_acc": 0.8919,
+    "int8_quant": {
+      "in_scale": 1.0,
+      "in_zero": -128,
+      "out_scale": 0.00390625,
+      "out_zero": -128
+    },
+    "minutes": 9.0
+  },
+  {
+    "size": 192,
+    "seed": 7,
+    "base": "mobilenetv2_0.35_192",
+    "epochs_phase1": 12,
+    "restored_phase1": 7,
+    "epochs_phase2": 25,
+    "restored_phase2": 18,
+    "lr_reductions": 6,
+    "float32_test_acc": 0.883,
+    "int8_quant": {
+      "in_scale": 1.0,
+      "in_zero": -128,
+      "out_scale": 0.00390625,
+      "out_zero": -128
+    },
+    "minutes": 9.3
+  },
+  {
+    "size": 192,
+    "seed": 123,
+    "base": "mobilenetv2_0.35_192",
+    "epochs_phase1": 9,
+    "restored_phase1": 4,
+    "epochs_phase2": 8,
+    "restored_phase2": 1,
+    "lr_reductions": 4,
+    "float32_test_acc": 0.8548,
+    "int8_quant": {
+      "in_scale": 1.0,
+      "in_zero": -128,
+      "out_scale": 0.00390625,
+      "out_zero": -128
+    },
+    "minutes": 4.6
+  }
+]
